@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
+    <title>Practise</title>
+</head>
+<body>
+    <div>
+        <h1>I am Nimra</h1>
+    </div>
+
+    <div class="main">
+        <h2>I Love Pakistan</h2>
+        <h2>I like Sincear People</h2>
+    </div>
+
+<!-- ////////////////////////////////////////////////// -->
+    <div class="wrap">
+    <!-- Card with background COLOR -->
+    <article class="card color">
+      <span class="badge">New</span>
+      <div class="content">
+        <h3 class="title">Card with Background Color</h3>
+        <p class="meta">Border, box-shadow, overflow hidden, opacity applied.</p>
+      </div>
+    </article>
+
+    <!-- Card with background IMAGE -->
+    <article class="card image">
+      <span class="badge">Featured</span>
+      <div class="content">
+        <h3 class="title">Card with Background Image</h3>
+        <p class="meta">Image fills the card, extra parts are clipped by <code>overflow: hidden</code>.</p>
+      </div>
+    </article>
+  </div>
+<!-- ////////////////////////////////////////////////////////// -->
+   <!-- <div class="container">
+    <p>I'm a direct child paragraph (child selector > works)</p>
+    <div>
+      <p>I'm nested deeper (won't be styled by >)</p>
+    </div>
+  </div> -->
+
+  <h2>Selectors in Action</h2>
+  <p>I am right after h2 (adjacent sibling +)</p>
+  <p>I am also after h2 (general sibling ~ applies italic)</p>
+
+  <ul>
+    <li>First item (red)</li>
+    <li>Middle item</li>
+    <li>Last item (blue)</li>
+  </ul>
+
+  <form>
+    <input type="text" placeholder="Enter text here">
+    <input type="submit" value="Submit">
+  </form>
+
+  <!-- 8. Static & Relative Positioning */ -->
+ <!-- /*  Create a box with position: relative and move it slightly using top and left -->
+  <div class="box">Moved Box</div>
+
+  <!--  Place a small box inside a parent container using position: absolute (aligned top-right). -->
+     <div class="parent">
+    Parent Box
+    <div class="child">Child</div>
+  </div>
+
+  <!-- Make a fixed navigation or button at the bottom-right corner of the screen. -->
+    <button class="fixed-btn">Contact Me</button>
+
+    <!-- Create a sticky header that stays at the top when you scroll down the page -->
+     <header>
+     My Sticky Header
+  </header>
+
+  <section style="background: #f4f4f4;">
+    <h2>Scroll Down</h2>
+    <p>This is the first section. Keep scrolling to see the sticky header in action.</p>
+  </section>
+
+  <section style="background: #ddd;">
+    <h2>Another Section</h2>
+    <p>The header stays visible while scrolling.</p>
+  </section>
+</body> 
+</html>
